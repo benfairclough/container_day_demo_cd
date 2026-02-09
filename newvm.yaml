@@ -157,7 +157,7 @@ spec:
        endPort: 65000
      - protocol: TCP
        port: 1
-       endPort: 65000
+       endPort: 60000
 status:
   conditions:
    - status: "True"
